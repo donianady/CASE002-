@@ -12,7 +12,7 @@
   <header class="site-header">
     <a class="brand" href="#story" aria-label="Case 002 home">
       <span class="brand-mark">✦</span>
-      <span>THE MIDNIGHT ARCHIVE<small>UNSOLVED FILES DIVISION</small></span>
+      <span>THE DETECTIVE'S JOURNAL<small>UNSOLVED FILES DIVISION</small></span>
     </a>
     <div class="case-status"><span class="status-dot"></span> ACTIVE INVESTIGATION <b>№ 002</b></div>
   </header>
@@ -39,7 +39,7 @@
         <div class="page-heading">
           <p class="eyebrow">THE MIDNIGHT ARCHIVE <span>/</span> CASE FILE 002</p>
           <h2>The Last Light<br><em>at Blackthorn House</em></h2>
-          <p class="subtitle">A locked room. A missing letter. Five people with something to hide.</p>
+          <p class="subtitle">Five suspects. One secret. Can you uncover the truth?</p>
         </div>
 
         <div class="hero-art" role="img" aria-label="A lonely manor house beneath a stormy night sky">
@@ -76,6 +76,22 @@
             <article class="evidence"><span class="evidence-number">E-04</span><h3>The torn schedule</h3><p>A corner of the evening's guest schedule was missing. The remaining page had a handwritten mark beside 11:35.</p></article>
           </div>
         </div>
+        <div class="evidence-board">
+          <p class="eyebrow">INVESTIGATION BOARD</p>
+          <h3>Explore the hidden clues</h3>
+          <details>
+            <summary>CLUE 01-The library clock</summary>
+            <p>The clock stopped at 11:32 PM. Could someone have changed it deliberately?</p>
+          </details>
+          <details>
+            <summary>CLUE 02-The wet footprints</summary>
+            <p>Water drops that were appeared near the east corridor. May someone have used another way.</p>
+          </details>
+          <details>
+            <summary>CLUE 03-The missing schedule/summary>
+              <p>A handwritten mark beside 11:35 could indicate a planned event.</p>
+          </details>
+        </div>
         <div class="page-footer"><span>FILE 002 — PAGE 01 / 04</span><a href="#suspects">CONTINUE TO SUSPECTS ↗</a></div>
       </section>
 
@@ -85,6 +101,13 @@
           <p class="eyebrow">PERSONS OF INTEREST <span>/</span> 05 PROFILES</p>
           <h2>Everyone has<br><em>a reason.</em></h2>
           <p class="subtitle">Read each profile carefully. Notice what they say — and what they avoid saying.</p>
+        </div>
+        <div class="suspect-search">
+          <input
+          type="text"
+          id="searchSuspect"
+          placeholder="Search for a suspect...."
+          oninput="filterSuspects()">
         </div>
         <div class="suspect-list">
           <article class="suspect-card">
@@ -153,7 +176,16 @@
         </div>
         <div class="page-footer"><a href="#suspects">↖ BACK TO SUSPECTS</a><span>FILE 002 — PAGE 03 / 04</span><a href="#solution">OPEN THE FINAL FILE ↗</a></div>
       </section>
-
+      <div class="notes-box">
+        <h3>YOUR DETECTIVE NOTES</h3>
+        <p>Who do you think took the letter?</p>
+        <textarea id="detectiveNotes"
+        placeholder="write your theory here....">
+      </textarea>
+    <button onclick="saveNotes()">SAVE MY THEORY</button>
+      </div>
+      <p id="saveMessage"></p>
+    </div>
       <!-- PAGE 4: SOLUTION -->
       <section class="page" id="solution">
         <div class="page-heading compact">
@@ -197,6 +229,7 @@
       </section>
     </div>
   </main>
-  <footer class="site-footer"><span>THE MIDNIGHT ARCHIVE</span><span>FICTIONAL CASE FILE · CREATED FOR CURIOUS MINDS</span><span>EST. MMXXVI</span></footer>
+  <footer class="site-footer"><span>THE DETECTIVE'S JOURNAL</span><span>FICTIONAL CASE FILE · CREATED FOR CURIOUS MINDS</span><span>EST. MMXXVI</span></footer>
+  <script src="case003.js"></script>
 </body>
 </html>

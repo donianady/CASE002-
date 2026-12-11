@@ -11,15 +11,15 @@
   --panel: #10151a;
   --panel-soft: #151c22;
   --line: #29343b;
-  --text: #e8e4d9;
+  --text: #d8d3c6;
   --muted: #9ba3a3;
   --faint: #647078;
-  --accent: #bd9a65;
-  --accent-light: #e0c18d;
+  --accent: #a83232;
+  --accent-light: #df7777;
   --danger: #a75c50;
   --serif: 'Cormorant Garamond', Georgia, serif;
-  --sans: 'Manrope', Arial, sans-serif;
-  --mono: 'DM Mono', monospace;
+  --sans: 'Poppins', Arial, sans-serif;
+  --mono: 'JetBrains Mono', monospace;
   --content-width: 1180px;
 }
 
@@ -84,7 +84,7 @@ body:has(.page:target) #story:not(:target) { display: none; }
 .page-heading.compact { margin-bottom: 35px; }
 
 .hero-art {
-  height: 300px; position: relative; overflow: hidden; margin: 35px 0 34px;
+  height: 380px; position: relative; overflow: hidden; margin: 35px 0 34px;
   background: linear-gradient(180deg, #18232c 0%, #111920 52%, #090d11 100%);
   border: 1px solid #28343a;
 }
@@ -200,4 +200,69 @@ body:has(.page:target) #story:not(:target) { display: none; }
   .case-closed h3 { font-size: 23px; }
   .page-footer { flex-wrap: wrap; font-size: 7px; }
   .site-footer { flex-wrap: wrap; justify-content: center; text-align: center; }
+}
+.notes-box {
+  margin-top: 30px;
+  padding: 30px;
+  background: #10151a;
+  border: 2px solid #bd9a65;
+}
+.notes-box h3 {
+  color: #bd9a65;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+.notes-box textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 12px;
+  background: #090b0e;
+  color: white;
+  border: 1px solid #29343b;
+  resize: vertical;
+}
+.notes-box button {
+margin-top: 12px;
+padding: 12px 20px;
+background: #bd9a65;
+border: none;
+cursor: pointer;
+}
+.suspect-search {
+  margin-buttom: 25px;
+}
+.suspect-search input {
+  width: 100%;
+  padding: 14px;
+  background: #10151a;
+  color: white;
+  border: 2px solid #bd9a65;
+  outline: none;
+}
+.evidence-board {
+  margin-top: 35px;
+  padding: 22px;
+  background: #10151a;
+  border: 2px solid #29343b;
+
+}
+.evidence-board h3 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 25px;
+}
+.evidence-board details {
+  margin-top: 12px;
+  padding: 14px;
+  background: #151c22;
+  border: 2px solid #29343b;
+}
+.evidence-board summary {
+  color: #bd9a65;
+cursor: pointer;
+font-size: 12px;
+}
+.evidence-board details p {
+  color: #b9c0be;
+  font-size: 12px;
+  line-height: 1.8;
 }
