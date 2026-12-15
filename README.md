@@ -14,8 +14,6 @@ Suspect Search: Quickly find a suspect by name.
 
 Deductions: Examine motives, contradictions, and evidence.
 
-The Clues Files: A section which includes all the clues collected to help the detective when getting stock.
-
 The Truth: Reveal the final solution to the mystery.
 
 Detective's Notes: Write down your own theories.
