@@ -235,33 +235,7 @@ cursor: pointer;
   border: 2px solid #bd9a65;
   outline: none;
 }
-.evidence-board {
-  margin-top: 35px;
-  padding: 22px;
-  background: #10151a;
-  border: 2px solid #29343b;
 
-}
-.evidence-board h3 {
-  font-family: Georgia, 'Times New Roman', Times, serif;
-  font-size: 25px;
-}
-.evidence-board details {
-  margin-top: 12px;
-  padding: 14px;
-  background: #151c22;
-  border: 2px solid #29343b;
-}
-.evidence-board summary {
-  color: #bd9a65;
-cursor: pointer;
-font-size: 12px;
-}
-.evidence-board details p {
-  color: #b9c0be;
-  font-size: 12px;
-  line-height: 1.8;
-}
 /* FINAL FIX — SOLUTION PAGE */
 .shell:has(#solution:target) {
   display: grid !important;
@@ -311,4 +285,25 @@ font-size: 12px;
   #solution .solution-verdict h3 {
     font-size: 30px;
   }
+}
+.clues-files {
+  margin-top: 20px;
+  padding: 25px;
+border: 2px solid #bd9a65;
+background-color: #10151a;
+}
+.clues-files h2 {
+  color: #bd9a65;
+  font-family: Georgia, serif;
+}
+.clues-files details {
+  margin-top: 10px;
+  padding: 15px;
+  border: 2px solid #29343b;
+  background-color: #151c22;
+}
+.clues-files summary {
+    color: #bd9a65;
+  cursor: pointer;
+  font-size: 15px;
 }
